@@ -192,3 +192,17 @@ input:focus {
     border: none;
     border-radius: var(--sm);
 }
+
+#readbox button {
+    border: none;
+    border-radius: var(--xs);
+    padding: var(--sm);
+    font-size: var(--md);
+    box-shadow: var(--shadow);
+    transition: 0.4s;
+}
+
+#readBox button:hover {
+    transform: translateY(-4px);
+    cursor: pointer;
+}
