@@ -187,3 +187,8 @@ input:focus {
     border-radius: var(--sm);
     border-color: var(--blue);
 }
+
+#readBox {
+    border: none;
+    border-radius: var(--sm);
+}
