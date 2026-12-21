@@ -98,7 +98,7 @@ body {
     position: absolute;
     width: 10%;
     transform: translate(-50%,-50%);
-    transition: 0.4s;
+    transition: transform 0.4s;
 }
 
 .ornament:hover {
