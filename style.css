@@ -98,10 +98,12 @@ body {
     position: absolute;
     width: 10%;
     transform: translate(-50%,-50%);
+    transition: 0.4s;
 }
 
 .ornament:hover {
     transform: translate(-50%, -50%) scale(1.2);
+    cursor: pointer;
 }
 
 .inputArea {
