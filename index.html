@@ -5,40 +5,47 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>decorate my tree!</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Braah+One&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
 </head>
-<body>
-    <h1>send me messages!</h1>
-    <p id="count">0 messages!</p>
+<body class="balsamiq-sans-regular">
+    <h1>decorate my tree!</h1>
+    <p id="count">0 ornaments!</p>
     <!--customize later, add a doodle feature or something?-->
     <div id="tree">
         <img id="treeImage" src="christmasTree.png" alt="christmas tree">
     </div>
-    <button id="hangButton">add an ornament!</button>
-    <button id="cancelButton" class="outline" hidden>cancel :(</button>
+    <button class="balsamiq-sans-regular" id="hangButton">add an ornament!</button>
+    <button class="balsamiq-sans-regular" id="cancelButton" class="outline" hidden>cancel :(</button>
     <p id="hint" hidden>tap the tree where you want your ornament!</p>
     <dialog id="writeBox">
         <form id="form">
-            <h2>send me a message!</h2>
+            <h2>add an ornament to my tree!</h2>
             <p>pick an ornament:</p>
             <div id="picker">
                 <label><input type="radio" name="ornament" value="ornament1.png" checked><img src="ornament1.png" alt="ornament 1"></label>
                 <label><input type="radio" name="ornament" value="ornament2.png" checked><img src="ornament2.png" alt="ornament 2"></label>
                 <label><input type="radio" name="ornament" value="ornament3.png" checked><img src="ornament3.png" alt="ornament 3"></label>
             </div>
-            <label for="nameInput">your name</label>
-            <input id="nameInput" type="text" maxlength="30" required>
-            <label for="messageInput">your message</label>
-            <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+            <div class="inputArea">
+                <label for="nameInput">your name</label>
+                <input class="balsamiq-sans-regular" id="nameInput" type="text" maxlength="30" placeholder="your name" required>
+            </div>
+            <div class="inputArea">
+                <label for="messageInput">your message</label>
+                <textarea class="balsamiq-sans-regular" id="messageInput" maxlength="200" rows="4" placeholder="your message" required></textarea>
+            </div>
             <p class="note">note: everyone who visits this page can read your message :)</p>
-            <button type="submit">hang ornament on tree :D</button>
-            <button type="button" id="formCancel" class="outline">cancel</button>
+            <button class="balsamiq-sans-regular" type="submit">hang ornament on tree :D</button>
+            <button class="balsamiq-sans-regular" type="button" id="formCancel" class="outline">cancel</button>
         </form>
     </dialog>
     <dialog id="readBox">
         <img id="readOrnament" alt="" width="80">
         <p id="readMessage"></p>
         <p id="readName" class="note"></p>
-        <button id="closeButton" class="outline">close</button>
+        <button class="balsamiq-sans-regular" id="closeButton" class="outline">close</button>
     </dialog>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
